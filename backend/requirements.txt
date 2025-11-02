@@ -1,0 +1,5 @@
+flask
+flask-cors
+web3
+py-solc-x
+eth-account
